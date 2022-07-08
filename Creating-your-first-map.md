@@ -28,7 +28,7 @@ For that, as I mentioned on the previous section, you can set the value of the `
 >       TITLE: ¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 >  SORT TITLE: ¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 >      AUTHOR: ¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
->        ISBN: ¬999999999999^          ASIN:¬A999999999
+>        ISBN: ¬999999999999           ASIN:¬A999999999
 >   PUBLISHER: ¬XXXXXXXXXXXXXXXXXXXXXXXXXXX
 >   PUBLISHED YEAR: ¬999  MONTH:¬9
 >       PAGES: ¬999
@@ -67,6 +67,35 @@ Once those placeholders are in-place in our map, the next step is to define what
   - `MSG` is a special status label that can be used to convey coloured information about the status of the application, only one can be present in each map;
   - `CHK` is a single character text field that works as a check box accepting only `X` and `/` as input, any arguments given to it are ignored;
   - `SEL` is similar to `CHK` but takes a number as argument and forms a group of exclusive choice boxes (i.e. only one can be selected at any given moment);
+
+On a map like our example, this would look a lot like repeating itself and there is no direct relationship between the field placeholder and the field definition, so it is easy to get lost on a big map. For reference, the declaration of the fields of our example maps would look like this:
+
+```
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬9999999999999
+¬A9999999999
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬9999
+¬99
+¬9999
+¬SEL:1
+¬SEL:1
+¬SEL:1
+¬99
+¬XXXXXXXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXX
+¬XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+```
+
+Fields in a map can be declared anywhere, at the top of the file, on the bottom, or even right below the line where the field is placed. However, I wouldn't recommend this last approach. It may seem easier to account for the fields in a map but it also can create great separation between the lines of the map, making it difficult to see how the map will look like on the screen.
 
 Only fields matching a placeholder and a declaration are displayed, i.e., if you declare more fields than you place on the map, the extra will be ignored (thus it is a good place to look for if a field you declared is not being show). Similarly, if you place more placeholders on your map than you declared fields, the extra placeholders will be ignored. Also notice that any content on a map that overlaps with a field will be stripped and never shown to the user, not even if the field is hidden.
 
