@@ -18,7 +18,7 @@ Application app = new(new TestMap());
 app.Run();
 ```
 
-Most customisation of the application is related to its appearance (although some relate to behaviour) and the reason for . To customise the application just call the instance methods provided by the Application class. The following lists the application configuration methods and their behaviour. Notice these methods can only be called on an application that is not running and will change the behaviour for any maps shown in it, it is not possible to change these settings to affect specific maps only.
+Most customisation of the application is related to its appearance (although some relate to behaviour). To customise the application just call the instance methods provided by the Application class. The following lists the application configuration methods and their behaviour. Notice these methods can only be called on an application that is not running and will change the behaviour for any maps shown in it, it is not possible to change these settings to affect specific maps only.
 
 
 * `PreserveGivenFieldValues()`<br/>
