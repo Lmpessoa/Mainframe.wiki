@@ -1,3 +1,7 @@
+Terminal applications are really easy to develop and even though you can build one using .NET command line tools it is a lot easier using Visual Studio or any other IDE of your choice.
+
+All classes shown in the sections below belong to the Lmpessoa.Terminal namespace. You might want to import it globally.
+
 The first step in making a Terminal application is to instantiate the <code>Application</code> class. That's as simple as this:
 
 ```cs
