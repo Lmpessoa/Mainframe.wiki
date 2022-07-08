@@ -28,4 +28,6 @@ If the modern developer has little to no contact at all with developing an actua
 
 * If you are planning on developing a really big Terminal application, make sure you don't stack too many maps on your navigation stack, watch for the memory limits of the server machine it will run on later (and the number of concurrent users).
 
+* UX would mandate that you pay attention to the fact that terminal colours can be overridden by each user and there are even sites where users share their set of choice, like [Gogh](https://gogh-co.github.io/Gogh/). Some sets even reduce all colours to a palette of just two. IMHO, I wouldn't consider this much since each colour value in a terminal is meant to have convey a specific colour.
+
 Also note that there is absolutely no demand that you follow these guidelines, you might just find out that another set of rules that works best for you, your applications and/or your users, or even they may be enforced by your organisation.
