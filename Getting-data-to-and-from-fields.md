@@ -22,7 +22,7 @@ Another thing that must be taken in consideration regarding fields is that all v
 
 ```cs
    public BookFormat Format {
-      get => $"{Fields[10]}{Fields[11]}{Fields[12]}".ToUpper() switch {
+      get => $"{Fields[10].Value}{Fields[11].Value}{Fields[12].Value}".ToUpper() switch {
          "X  " => BookFormat.Paperback,
          " X " => BookFormat.Hardcover,
          "  X" => BookFormat.Ebook,
