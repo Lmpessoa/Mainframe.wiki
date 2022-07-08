@@ -90,3 +90,9 @@ help.Show();
 When a new map is shown, the previous map does not simply dies. Instead, the `Application<` class automatically keeps track of each open map and allows you to navigate all the way back to the first map by just calling `Close()` on the current map (notice you can only close the map that is the current one being displayed). The application ends when the first map on this stack is closed.
 
 Now you might be wondering why do I require you to instantiate the map class? I could have easily done it using reflection and/or dependency inversion techniques but by having you instantiate it yourself makes the code simpler and allows you to decide what is the best way to do it (design patterns involved or not). Also, that will enable you to keep track and pass data between maps with ease.
+
+## Navigating between fields
+
+Once you get your first map on the screen the first thing you might wonder is how you get to move between fields. That can mostly be done with the `TAB` and arrow keys. While the arrow keys will allow you to move freely through the screen, the `TAB` key will move you straight to the next visible and editable field (labels are not editable).
+
+Some old console applications used to allow navigating through fields using the `ENTER` key. We chose not to hardcode this in the framework because `ENTER` might mean different things in the view of different people, organisations or applications, but is also quite simple to implement if necessary (however I'll get to it later).
