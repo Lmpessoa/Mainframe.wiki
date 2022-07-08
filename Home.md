@@ -1,4 +1,4 @@
-<img alt="Terminal icon" src="http://github.com/Lmpessoa/Terminal/Resources/Header.svg" height="150">
+<img alt="Terminal icon" src="/Lmpessoa/Terminal/raw/main/Resources/Header.svg" height="150">
 
 Terminal is a simple visual user interface toolkit for developing console .NET applications.
 
