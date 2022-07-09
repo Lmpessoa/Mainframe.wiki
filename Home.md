@@ -8,5 +8,5 @@ Using the Terminal toolkit is really easy and simple as I outlined. The followin
 * [Creating your first map](/Lmpessoa/Terminal/wiki/Creating-your-first-map)
 * [Getting data to and from fields](/Lmpessoa/Terminal/wiki/Getting-data-to-and-from-fields)
 * [Making maps do things](/Lmpessoa/Terminal/wiki/Making-maps-do-things)
-* [Shining happy apps (and maps)(/Lmpessoa/Terminal/wiki/Shining-happy-apps-(and-maps))
+* [Shining happy apps (and maps)](/Lmpessoa/Terminal/wiki/Shining-happy-apps-(and-maps))
 * [Finishing touches](/Lmpessoa/Terminal/wiki/Finishing-touches)
