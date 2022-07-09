@@ -75,13 +75,13 @@ Colours can still be applied to maps and fields although some restrictions apply
 
 If you remember well the last time you saw it, you will notice there are three extra lines there (and for the sake of brevity, I also supressed the field definitions), all starting with a colon `:`.  This is another special marker line for our map indicating this will provide colour information for the previous content line (the one starting with `&gt;`). Each content line might have at most 2 colour lines, the first indicates the foreground colour while the second indicates the background colour. Look at lines 2 and 3 how I used this formatting to give some colour to the app logo. Each individual character on a line may have a different colour and each one with a different colour must be specified. The following table shows the possible colour values that can be applied to map formatting.
 
-![Colour table](/Lmpessoa/Terminal/raw/main/Resources/colours-table.svg)<br/>
+<img alt="Colour table" src="/Lmpessoa/Terminal/raw/main/Resources/colours-table.svg" height="60"><br/>
 
 However, it is possible to use one repeating colour for all maps of your application and have it consistent through all your maps that is using the highlight colour. The highlight colour is identified by the plus sign `+` always on the first colour line (it is ignored on the second line as well as any background colour where the highlight mark is found on the first line). On our example map, it has been used to highlight the key to be pressed in order to get the map to perform an action (which is a practice I recommend, no matter which colours you use).
 
 The resulting screen will look something like this (adapted for the colour set you use on your terminal):
 
-![Sample Terminal screen](/Lmpessoa/Terminal/raw/main/Resources/coolread-colours.png)<br/>
+<img alt="Sample Terminal screen" src="/Lmpessoa/Terminal/raw/main/Resources/coolreads-colours.png" width="600"><br/>
 
 There are no means to override the base colours of a map, that mandatorily retain the default colours of the client terminal application (usually gray text on a black background). That does not mean there is no way to but also doesn't mean you should do. It is important to choose wisely when and where to apply colours to a map in order not to distract or confuse the user.
 
